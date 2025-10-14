@@ -1,0 +1,21 @@
+{
+  "api": {
+    "base_url": "https://api.the-odds-api.com/v4/sports",
+    "sport": "basketball_nba",
+    "regions": "us",
+    "markets": "h2h,spreads,totals",
+    "odds_format": "american"
+  },
+  "spaces": {
+    "enabled": true,
+    "bucket_name": "your-bucket-name",
+    "region": "nyc3",
+    "cache_control": "max-age=300"
+  },
+  "output": {
+    "filename": "nba_odds.json",
+    "pretty_print": true,
+    "include_minified": true
+  }
+}
+
